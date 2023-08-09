@@ -1,6 +1,6 @@
 # Summary
 
-Through this page user will get basic understanding of what is a Wiki page, pre-requisites and how to create a new Wiki page
+Through this page user will get basic understanding of what is a Wiki page, pre-requisites, create a new Wiki page and edit an existing Wiki page through GitHub site. In case you want to learn the same through command line kindly check the link - https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages.
 
 
 # Table of Contents
@@ -9,6 +9,7 @@ Through this page user will get basic understanding of what is a Wiki page, pre-
 2. [Wiki Page](#Wiki-Page)
 3. [Structure of a Wiki Page](#Structure-of-a-Wiki-Page)
 4. [Creating a Wiki Page](#Creating-a-Wiki-Page)
+5. [Editing a Wiki Page](#Editing-a-Wiki-Page)
 
 
 # **Pre - requisite**
@@ -42,10 +43,7 @@ All of these sections can be seen in below image
 
 # **Creating a Wiki Page**
 
-You can add and edit wiki pages directly on GitHub or locally using the command line. Instructed steps add a Wiki page directly in GitHub are mentioned below or command line kindly check the link - https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
-
-## Steps to create a Wiki Page
-Basic pre-requisite to add a Wiki page is to have an existing GitHub repository. If you have to create a repository first please check the link -https://docs.github.com/en/get-started/quickstart/create-a-repo and then perform the following steps.
+## Follow these steps to create a Wiki Page
  
 1. **Step 1.** On GitHub.com, navigate to the main page of the repository.
 
@@ -63,3 +61,17 @@ Basic pre-requisite to add a Wiki page is to have an existing GitHub repository.
 
 ![image](https://github.com/KanikaRustagiAuthor/Learning-wiki-pages/assets/141848604/428b3f7d-fe9b-4e07-a7c9-0c4b56375100)
 
+
+# **Editing a Wiki Page**
+
+## Follow these steps to edit a Wiki Page
+
+1. Under your repository name, click  ***Wiki*** tab.
+
+2. Using the wiki sidebar on the right, navigate to the page you want to change. In the upper-right corner of the page, click ***Edit*** button.
+
+3. Use the text editor to edit the page's content.
+
+4. In the ***Edit message*** field, type a commit message describing the new file you’re adding.
+
+5. To commit your changes to the wiki, click ***Save Page*** button.
