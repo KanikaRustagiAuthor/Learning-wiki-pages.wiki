@@ -1,7 +1,3 @@
-
-# GitHub Wiki Pages : A Quick Start Guide
-
-
 # Summary
 
 Through this page user will get basic understanding of what is a Wiki page, pre-requisites and how to create a new Wiki page
