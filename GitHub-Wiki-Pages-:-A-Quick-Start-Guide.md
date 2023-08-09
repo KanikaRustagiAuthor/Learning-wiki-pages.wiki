@@ -1,20 +1,20 @@
 # Summary
 
-Through this page user will get basic understanding of what is a Wiki page, pre-requisites, create a new Wiki page and edit an existing Wiki page through GitHub site. In case you want to learn the same through command line kindly check the link - https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages.
+This document aims to give users a basic understanding of GitHub Wiki Pages, covering pre-requisites, creating new wiki pages, and editing existing ones through GitHub site. In order to learn the same through command line please check the link - https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages.
 
 
 # Table of Contents
 
 1. [Pre-requisite](#Pre-requisite)
 2. [Wiki Page](#Wiki-Page)
-3. [Structure of a Wiki Page](#Structure-of-a-Wiki-Page)
-4. [Creating a Wiki Page](#Creating-a-Wiki-Page)
-5. [Editing a Wiki Page](#Editing-a-Wiki-Page)
+    * [Structure of a Wiki Page](#Structure-of-a-Wiki-Page)
+3. [Creating a Wiki Page](#Creating-a-Wiki-Page)
+4. [Editing a Wiki Page](#Editing-a-Wiki-Page)
 
 
 # **Pre - requisite**
 
-There is only one pre-requisite to add a Wiki page and that is to have an existing GitHub repository. In order to create a repository you can check the link - https://docs.github.com/en/get-started/quickstart/create-a-repo 
+The only pre-requisite for working with a Wiki page is to have an existing GitHub repository. In order to create a repository you can check the link - https://docs.github.com/en/get-started/quickstart/create-a-repo 
 
 
 # **Wiki Page**
@@ -22,7 +22,7 @@ There is only one pre-requisite to add a Wiki page and that is to have an existi
 A Wiki page is a dedicated section of a repository for hosting documentation on Github.com. You can further use the repository's wiki page to share long-form content about your project, such as how to use it, how you designed it, or its core principles.
 
 
-# **Structure of a Wiki Page**
+## **Structure of a Wiki Page**
 
 Following is the basic structure of a Wiki page -
 
