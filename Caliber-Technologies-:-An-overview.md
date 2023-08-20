@@ -11,6 +11,7 @@ With world-class solutions and supreme functionality, we are proud to be key sol
 2. Our Core Values
 3. Our Journey
 4. Our Products
+5. References
 
 ### <u>What we do</u>
 
@@ -21,7 +22,16 @@ We passionately design Informatics and IT solutions for regulated industries. Ou
 
 We have five core values which acts as our guiding principles.
 
-
+1. Quality Relationship
+   * We value long lasting relationships the most, be it our customers or team
+2. Commitment First
+   * Commitment was very imp. Believe in our motto "Deliver More. Deliver Excellence"
+3. Global Acumen
+   * All products are made as per global needs and standards. Plus are used all around the world
+4. Solution Providers
+   * We are inherently solution providers. Making path breaking products and continuously striving to improve and meet market needs
+5. Compassionate Leadership
+   * We believe human need to grow and sustain
 
 ### <u>Our Journey</u>
 
@@ -37,3 +47,8 @@ We create products that enhance operations and transform regulated enterprises w
 ||assure-iq|CaliberESM| CaliberDashboard|
 ||docs-iq| CalibereLog| CaliberLabAssistant|
 ||learn-iq|||
+
+
+### <u>References</u>
+
+This whole document is created from [Caliber Technologies website](https://caliberuniversal.com/about/)
